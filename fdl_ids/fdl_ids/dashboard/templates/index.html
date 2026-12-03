@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}Home{% endblock %}{% block page %}index{% endblock %}
+{% block body %}
+<h1>Federated Deep Learning-based Intrusion Detection</h1>
+<p class="muted">Detector: {{ mode }}</p>
+<div class="grid">
+<a class="card" href="/client/alice"><h2>Alice</h2><p>Client node</p></a>
+<a class="card" href="/client/bob"><h2>Bob</h2><p>Client node</p></a>
+<a class="card" href="/attacker"><h2>Attacker</h2><p>Inject DoS / Probe / R2L / U2R</p></a>
+</div>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}Attacker{% endblock %}{% block page %}attacker{% endblock %}
+{% block body %}
+<h1>Attacker console <span id="status" class="pill ok">connecting…</span></h1>
+<section class="panel"><h2>Target</h2>
+{% for c in clients %}<label><input type="radio" name="target" value="{{ c }}" {% if loop.first %}checked{% endif %}> {{ c|capitalize }}</label> {% endfor %}
+<label><input type="radio" name="target" value="both"> Both</label></section>
+<section class="panel"><h2>Attack</h2>
+{% for a in attacks %}<button class="atk" data-type="{{ a }}">{{ a }}</button> {% endfor %}</section>
+<section class="panel"><h2>Results</h2><div id="log" class="log"></div></section>
+{% endblock %}

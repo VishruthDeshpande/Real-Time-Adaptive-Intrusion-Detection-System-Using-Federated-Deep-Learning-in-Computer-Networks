@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}{{ title }}{% endblock %}{% block page %}client{% endblock %}
+{% block body %}
+<h1 id="node" data-name="{{ name }}">{{ title }} <span id="status" class="pill ok">connecting…</span></h1>
+<p class="muted">Detector: {{ mode }}</p>
+<section class="panel"><h2>Live traffic alerts</h2><div id="log" class="log"></div></section>
+<section class="panel"><h2>File scanner</h2>
+<input type="file" id="file"><button id="scan">Scan file</button><div id="scanout" class="log"></div></section>
+{% endblock %}
